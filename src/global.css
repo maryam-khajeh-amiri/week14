@@ -1,0 +1,80 @@
+body{
+    max-width: 750px;
+    margin: auto;
+    min-height: 100vh;
+    /* padding: 10px; */
+    line-height: 1.5;
+    font-size: 15px;
+  margin-bottom: 20px;
+  background-color: rgb(230, 230, 239);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+button{
+    width: 60px;
+    color: blue;
+     padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+  margin: 8px;
+}
+button:hover{
+    background-color: rgb(23, 10, 60);
+    color: white;
+}
+.searchicon{
+    margin-left: 5px;
+    color: blue;
+    cursor: pointer;
+}
+
+.styleIcon{
+    color: rgb(17, 17, 123);
+    font-size: 20px;
+    cursor: pointer;
+}
+.styleIcon:hover{
+    color: red;
+
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.contacticon{
+    font-size: 70px;
+    margin-top: 5px;
+    color: rgb(29, 29, 92);
+}
+input{
+    cursor: pointer;
+    border-radius: 10px;
+}
+input:hover{
+    background-color: rgb(155, 183, 222);
+}
+.modal{
+    background-color: rgb(121, 170, 200);
+ text-align: center;
+ 
+}
+ .handledeleteadd{
+
+    display: flex;
+    justify-content: space-between;
+ }
+ .delete-all{
+    font-size: 40px;
+    color: red;
+    cursor: pointer;
+ }
+
+ .edit-or-add{
+    font-size: 30px;
+ }
